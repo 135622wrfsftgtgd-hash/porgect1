@@ -1,0 +1,326 @@
+/* ================= RESET ================= */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins;
+}
+
+body{
+background:#0b1220;
+color:#fff;
+}
+
+/* ================= CONTAINER ================= */
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+/* ================= NAVBAR ================= */
+.header{
+background:#0f172a;
+padding:15px;
+position:fixed;
+top:0;
+width:100%;
+z-index:1000;
+border-bottom:1px solid rgba(255,255,255,0.05);
+}
+
+.nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+color:#00c897;
+font-weight:700;
+}
+
+.nav-links{
+display:flex;
+list-style:none;
+}
+
+.nav-links li{
+margin:0 10px;
+}
+
+.nav-links a{
+color:#fff;
+text-decoration:none;
+transition:0.3s;
+}
+
+.nav-links a:hover{
+color:#00c897;
+}
+
+/* ================= HERO ================= */
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:radial-gradient(circle,#0a7cff,#0b1220);
+}
+
+.hero h1{
+font-size:42px;
+}
+
+.hero p{
+color:#b8c0cc;
+margin-top:10px;
+}
+
+/* BUTTON */
+.btn{
+margin-top:20px;
+padding:10px 22px;
+background:#00c897;
+color:white;
+text-decoration:none;
+border-radius:6px;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#009f74;
+}
+
+/* ================= STATS ================= */
+.stats{
+background:#0f172a;
+padding:60px 0;
+text-align:center;
+}
+
+.stats-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.stats-grid h2{
+color:#00c897;
+font-size:32px;
+}
+
+/* ================= SERVICES (AI CARDS) ================= */
+.wc-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+padding:80px 8%;
+}
+
+.wc-card{
+background:#121a2a;
+border:1px solid rgba(255,255,255,0.08);
+border-radius:15px;
+overflow:hidden;
+transition:0.4s;
+}
+
+.wc-card:hover{
+transform:translateY(-10px);
+border-color:#00c897;
+box-shadow:0 15px 40px rgba(0,0,0,0.5);
+}
+
+.wc-card img{
+width:100%;
+height:180px;
+object-fit:cover;
+filter:contrast(1.1) saturate(1.2);
+}
+
+.wc-card h3{
+color:#00c897;
+margin:10px;
+}
+
+.wc-card p{
+color:#b8c0cc;
+margin:0 10px 15px;
+}
+
+/* ================= PLANS ================= */
+.plans-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(270px,1fr));
+gap:25px;
+padding:90px 8%;
+}
+
+.plan-card{
+background:#121a2a;
+border:1px solid rgba(255,255,255,0.08);
+border-radius:18px;
+padding:25px;
+text-align:center;
+transition:0.4s;
+position:relative;
+}
+
+.plan-card:hover{
+transform:translateY(-12px);
+border-color:#00c897;
+box-shadow:0 20px 50px rgba(0,0,0,0.5);
+}
+
+.plan-card h2{
+color:#00c897;
+}
+
+.price{
+font-size:32px;
+color:#0a7cff;
+margin:10px 0;
+}
+
+.plan-card ul{
+list-style:none;
+margin:20px 0;
+}
+
+.plan-card ul li{
+margin:8px 0;
+color:#b8c0cc;
+}
+
+.plan-card button{
+background:#00c897;
+border:none;
+padding:10px 18px;
+color:white;
+border-radius:8px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.plan-card button:hover{
+background:#009f74;
+}
+
+/* FEATURED PLAN */
+.plan-card.featured{
+border:2px solid #0a7cff;
+transform:scale(1.08);
+}
+
+.plan-card.featured::before{
+content:"BEST VALUE";
+position:absolute;
+top:15px;
+right:-40px;
+background:#0a7cff;
+color:white;
+padding:5px 60px;
+transform:rotate(45deg);
+font-size:12px;
+}
+
+/* ================= AI PAGE ================= */
+.hero-small{
+padding:120px 20px 60px;
+text-align:center;
+background:linear-gradient(135deg,#0a7cff,#00c897);
+}
+
+/* ================= FOOTER ================= */
+footer{
+text-align:center;
+padding:20px;
+color:#888;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:768px){
+.hero h1{font-size:28px}
+.plan-card.featured{transform:scale(1)}
+}
+.card img{
+width:100%;
+height:180px;
+object-fit:cover;
+display:block;
+}
+.card img{
+  width:100%;
+  height:170px;
+  object-fit:cover;
+  object-position:center;
+  transition:0.4s;
+}
+
+/* زووم خفيف عند الهوفر */
+.card:hover img{
+  transform:scale(1.05);
+}
+/* ===== PATIENT FORM ===== */
+
+.form-container{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:80px 20px;
+}
+
+form{
+  background:#121a2a;
+  padding:30px;
+  border-radius:15px;
+  width:100%;
+  max-width:450px;
+  border:1px solid rgba(255,255,255,0.08);
+}
+
+form input,
+form select,
+form textarea{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border:none;
+  border-radius:8px;
+  background:#0f172a;
+  color:white;
+  outline:none;
+}
+
+form textarea{
+  height:100px;
+  resize:none;
+}
+
+form button{
+  width:100%;
+  padding:12px;
+  background:#00c897;
+  color:white;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+form button:hover{
+  background:#009f74;
+}
+.ai-link{
+  text-decoration:none;
+  color:inherit;
+  display:block;
+}
+
+.ai-link:hover .wc-card{
+  transform:translateY(-10px) scale(1.02);
+  transition:0.3s;
+}

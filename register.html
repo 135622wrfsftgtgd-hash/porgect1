@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Patient Registration</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header">
+  <div class="container nav">
+    <h2 class="logo">HealthPro</h2>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="register.html">Register</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="hero-small">
+  <h1>Patient Registration</h1>
+  <p>Save patient data securely in browser</p>
+</section>
+
+<!-- FORM -->
+<section class="form-container">
+
+<form id="patientForm">
+
+  <input type="text" placeholder="Full Name" required>
+  <input type="number" placeholder="Age" required>
+  <input type="text" placeholder="Phone Number" required>
+  <input type="email" placeholder="Email" required>
+
+  <select required>
+    <option value="">Select Gender</option>
+    <option>Male</option>
+    <option>Female</option>
+  </select>
+
+  <textarea placeholder="Medical History"></textarea>
+
+  <button type="submit">Register Patient</button>
+
+</form>
+
+</section>
+
+<!-- SAVE SCRIPT -->
+<script>
+document.getElementById("patientForm").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    let name = document.querySelector('input[placeholder="Full Name"]').value;
+    let age = document.querySelector('input[placeholder="Age"]').value;
+    let phone = document.querySelector('input[placeholder="Phone Number"]').value;
+    let email = document.querySelector('input[placeholder="Email"]').value;
+    let gender = document.querySelector("select").value;
+    let history = document.querySelector("textarea").value;
+
+    let patient = { name, age, phone, email, gender, history };
+
+    let patients = JSON.parse(localStorage.getItem("patients")) || [];
+
+    patients.push(patient);
+
+    localStorage.setItem("patients", JSON.stringify(patients));
+
+    alert("✔ Patient Saved Successfully");
+
+    this.reset();
+});
+</script>
+</script>
+
+</body>
+</html>
